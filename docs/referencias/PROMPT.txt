@@ -1,0 +1,42 @@
+Use a skill /frontend-design:frontend-design e Cria uma landing page de menu digital para o restaurante "Alecrim & Brasa — Bistro e Café", em Lisboa. 
+É a página que um cliente novo abre no telemóvel (por QR code na mesa ou pelo Google) para ver o menu e reservar.
+
+DADOS DO RESTAURANTE
+- Nome: Alecrim & Brasa — Bistro e Café (restaurante fictício, projeto de portfólio)
+- Tipo: restaurante português contemporâneo
+- Morada: Rua das Brasas 12, 1100-000 Lisboa
+- Telefone / WhatsApp: +351 210 000 000
+- Email: geral@alecrimebrasa.pt
+- Avaliação Google: 4,8 ★ (320 avaliações, fictícias)
+- Horário: [preencher]
+- Menu: [colar categorias, pratos, descrições curtas e preços]
+
+ESTILO
+- Moderno, sofisticado, elegante e acolhedor. Inspiração em cozinha portuguesa de autor.
+- Paleta: fundo preto quente #0F0F0F, dourado #C9A96E como único destaque (botões, preços, detalhes). Regra 60-30-10.
+- Tipografia: Cormorant Garamond (títulos), Inter ou Manrope (texto). Texto base 16–17px, altura de linha 1,6.
+- Muito espaço em branco, cantos suaves (12px), linhas finas, sem sombras pesadas nem gradientes.
+- A fotografia dos pratos é a estrela: imagens 4:3 com cantos arredondados, lazy loading e placeholders elegantes enquanto não houver fotos reais.
+
+ESTRUTURA (mobile first, 375px como base)
+1. Hero: nome, uma frase curta de posicionamento, selo "4,8 ★ · 320 avaliações no Google", dois botões: "Ver menu" e "Reservar".
+2. Navegação de categorias fixa no topo ao fazer scroll (chips horizontais deslizáveis: Entradas, Peixe, Carne, Pratos do dia, Sobremesas, Bebidas e vinhos). A categoria ativa destaca-se ao fazer scroll.
+3. Menu: um cartão por prato com nome, descrição de uma ou duas linhas, preço alinhado à direita e ícones de alergénios/vegetariano/picante. Destaque visual para 2–3 "Recomendações da casa".
+4. Prato do dia / sugestão do chef, fácil de atualizar.
+5. Sobre nós: 2–3 frases e uma foto do espaço.
+6. Avaliações: 3 citações curtas de clientes [avaliações fictícias de demonstração] e link para o Google.
+7. Localização e horário: mapa Google incorporado, botão "Como chegar" e horário bem legível.
+8. Rodapé: contactos, Instagram/Facebook, lista de alergénios.
+
+CONVERSÃO
+- Barra fixa no fundo do ecrã em mobile com "Ligar", "WhatsApp" (wa.me/351210000000 com mensagem pré-escrita para reserva) e "Como chegar".
+- Botões com área de toque mínima de 44px.
+- Seletor PT/EN no topo (Lisboa recebe muitos turistas).
+
+UX E QUALIDADE
+- Responsivo: 1 coluna em mobile, 2 em tablet, 2–3 em desktop com largura máxima de 1100px.
+- Acessibilidade: contraste WCAG AA, HTML semântico, textos alternativos nas imagens, foco visível, respeitar prefers-reduced-motion.
+- Performance: um único ficheiro HTML com CSS e JS embutidos, imagens WebP, carregamento rápido em 4G.
+- Animações discretas apenas (fade suave ao entrar no ecrã).
+- SEO local: title e meta description com "restaurante português em Lisboa", dados estruturados schema.org Restaurant + Menu, Open Graph para partilha no WhatsApp.
+- Preços em euros no formato português (12,50 €).

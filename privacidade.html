@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Política de privacidade — Alecrim &amp; Brasa</title>
+<meta name="ds-title-pt" content="Política de privacidade — Alecrim &amp; Brasa">
+<meta name="ds-title-en" content="Privacy policy — Alecrim &amp; Brasa">
+<meta name="description" content="Como o Alecrim &amp; Brasa, restaurante em Lisboa, trata os seus dados pessoais: formulário de contacto, reservas por WhatsApp, cookies de estatística e os seus direitos (RGPD).">
+<meta name="theme-color" content="#0F0F0F">
+<!-- PREENCHER: substituir [DOMÍNIO] pelo domínio real e repor aqui: <link rel="canonical" href="https://[DOMÍNIO]/privacidade"> -->
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="img/logo-180.png">
+<link rel="preload" as="font" type="font/woff2" href="fonts/cormorant-garamond.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/manrope.woff2" crossorigin>
+<script src="js/head.js"></script>
+<style>
+/* Mesmas fontes, cores e variáveis da página principal (index.html) */
+@font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500 600; font-display: swap; src: url(fonts/cormorant-garamond.woff2) format('woff2'); }
+@font-face { font-family: 'Manrope'; font-style: normal; font-weight: 400 600; font-display: swap; src: url(fonts/manrope.woff2) format('woff2'); }
+:root {
+  --bg: #0F0F0F;
+  --surface: #1E1E1E;
+  --line: #2A2A2A;
+  --gold: #C9A96E;
+  --ink: #F5F0E6;
+  --ink-2: #8C8C8C;
+  --r: 12px;
+  --serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --gutter: 16px;
+  --ease: cubic-bezier(.2, .75, .15, 1);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1.0625rem/1.7 var(--sans); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+h1, h2, h3 { margin: 0; font-family: var(--serif); font-weight: 600; line-height: 1.15; }
+p { margin: 0; }
+html:not([lang="en"]) .en, html[lang="en"] .pt { display: none !important; }
+.skip { position: absolute; left: var(--gutter); top: -100px; z-index: 100; background: var(--gold); color: var(--bg); padding: 12px 16px; border-radius: var(--r); font-weight: 600; text-decoration: none; }
+.skip:focus { top: 12px; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+.wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 var(--gutter); }
+
+/* Cabeçalho */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: max(16px, env(safe-area-inset-top)); padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.top-logo { display: block; width: 132px; }
+.top-r { display: flex; align-items: center; gap: 10px; }
+.back { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 4px; color: var(--ink-2); font-size: .9375rem; font-weight: 600; text-decoration: none; }
+.back:hover { color: var(--gold); }
+.back svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.lang { display: inline-flex; border: 1px solid rgba(245, 240, 230, .3); border-radius: 999px; padding: 3px; }
+.lang button { min-width: 44px; min-height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--ink); font: 600 .875rem/1 var(--sans); letter-spacing: .04em; cursor: pointer; }
+.lang button[aria-pressed="true"] { background: var(--gold); color: var(--bg); }
+@media (max-width: 420px) {
+  .back .lbl { display: none; }
+  .top-logo { width: 116px; }
+  .lang button { min-width: 40px; min-height: 40px; }
+}
+
+/* Texto */
+main.wrap { padding-top: 48px; padding-bottom: 64px; }
+.eyebrow { color: var(--gold); font-size: .8125rem; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; }
+h1 { font-size: clamp(2.5rem, 9vw, 3.5rem); margin-top: 10px; }
+.upd { color: var(--ink-2); font-size: .9375rem; margin-top: 10px; }
+.intro { margin-top: 24px; color: rgba(245, 240, 230, .86); }
+.toc { margin: 32px 0 8px; padding: 20px 22px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+.toc h2 { font-size: 1.25rem; margin-bottom: 8px; }
+.toc ol { margin: 0; padding-left: 1.3em; color: var(--ink-2); }
+.toc li { padding: 2px 0; }
+.toc a { color: var(--ink); text-decoration: none; }
+.toc a:hover { color: var(--gold); }
+article section { padding-top: 40px; scroll-margin-top: 16px; }
+article h2 { font-size: clamp(1.625rem, 5.5vw, 2rem); padding-bottom: 12px; margin-bottom: 16px; background: linear-gradient(90deg, var(--gold), rgba(201, 169, 110, .25) 40%, var(--line)) left bottom / 100% 1px no-repeat; }
+article h3 { font-size: 1.375rem; margin: 24px 0 8px; }
+article p + p, article p + ul, article ul + p, article dl + p { margin-top: 12px; }
+article ul { margin: 12px 0 0; padding-left: 1.2em; }
+article li { padding: 3px 0; }
+article li::marker { color: var(--gold); }
+article a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: rgba(201, 169, 110, .6); overflow-wrap: anywhere; }
+article a:hover { color: var(--gold); }
+article b { font-weight: 600; }
+.card { margin-top: 16px; padding: 18px 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
+.card dl { display: grid; grid-template-columns: auto 1fr; gap: 6px 16px; margin: 0; }
+.card dt { color: var(--ink-2); }
+.card dd { margin: 0; min-width: 0; overflow-wrap: anywhere; }
+@media (max-width: 480px) { .card dl { grid-template-columns: 1fr; gap: 0; } .card dd { margin-bottom: 8px; } }
+.tbl { width: 100%; margin-top: 16px; border-collapse: collapse; font-size: .9375rem; }
+.tbl th, .tbl td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line); }
+.tbl th { color: var(--ink-2); font-weight: 600; font-size: .8125rem; letter-spacing: .04em; }
+.tbl code { font-size: .875rem; color: var(--gold); }
+@media (max-width: 560px) {
+  .tbl thead { display: none; }
+  .tbl tr { display: block; padding: 10px 0; border-bottom: 1px solid var(--line); }
+  .tbl td { display: block; padding: 2px 0; border: 0; }
+}
+
+/* Rodapé */
+.foot { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--ink-2); font-size: .875rem; }
+.foot a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: rgba(201, 169, 110, .5); }
+.foot a:hover { color: var(--gold); }
+.foot .sep::before { content: "·"; display: inline-block; margin: 0 6px; }
+.linkbtn::before { content: "·"; display: inline-block; margin: 0 6px; }
+.linkbtn { padding: 0; border: 0; background: none; color: inherit; font: inherit; text-decoration: underline; text-decoration-color: rgba(201, 169, 110, .5); text-underline-offset: 3px; cursor: pointer; }
+.linkbtn:hover { color: var(--gold); }
+.linkbtn[hidden] { display: none; }
+
+/* Banner de cookies (o mesmo da página principal; só aparece com o GA ativo) */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 44px; padding: 0 24px; border-radius: 999px; font: 600 1rem/1 var(--sans); text-decoration: none; cursor: pointer; border: 1px solid var(--gold); transition: background-color .2s, color .2s; }
+.btn-gold { background: linear-gradient(120deg, #9C7A3C 0%, #D9B872 22%, #F4E1A6 38%, #C9A35A 55%, #8E6C30 75%, #D9B872 100%); background-size: 220% 100%; color: #1A1408; border-color: rgba(244, 225, 166, .6); text-shadow: 0 1px 0 rgba(255, 245, 215, .35); box-shadow: inset 0 1px 0 rgba(255, 245, 215, .6), 0 4px 18px -6px rgba(201, 169, 110, .55); }
+.btn-line { background: transparent; color: var(--ink); border-color: rgba(245, 240, 230, .45); }
+.btn-line:hover { border-color: var(--gold); color: var(--gold); }
+.consent { position: fixed; left: var(--gutter); right: var(--gutter); bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 32; display: flex; flex-direction: column; gap: 14px; padding: 18px 18px 16px; background: var(--surface); border: 1px solid rgba(201, 169, 110, .35); border-radius: 16px; box-shadow: 0 24px 60px -16px rgba(0, 0, 0, .8); font-size: .9375rem; line-height: 1.55; color: rgba(245, 240, 230, .86); }
+.consent[hidden] { display: none; }
+.consent b { color: var(--ink); font-weight: 600; }
+.consent a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: rgba(201, 169, 110, .6); }
+.consent-a { display: flex; gap: 10px; }
+.consent-a .btn { flex: 1 1 0; }
+.motion .consent:not([hidden]) { animation: consentIn .5s var(--ease) both; }
+@keyframes consentIn { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+@media (min-width: 768px) { .consent { right: auto; bottom: 28px; left: 28px; max-width: 420px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { transition: none !important; animation: none !important; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#conteudo"><span class="pt">Saltar para o conteúdo</span><span class="en" lang="en">Skip to content</span></a>
+
+<header class="wrap top">
+  <a href="./" aria-label="Alecrim &amp; Brasa — início / home"><img class="top-logo" src="img/logo-texto.webp" srcset="img/logo-texto-480.webp 480w, img/logo-texto.webp 640w" sizes="132px" width="640" height="293" alt="Alecrim &amp; Brasa"></a>
+  <div class="top-r">
+    <a class="back" href="./"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span class="lbl"><span class="pt">Voltar ao início</span><span class="en" lang="en">Back to home</span></span></a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true" lang="pt">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false" lang="en">EN</button>
+    </div>
+  </div>
+</header>
+
+<!--
+  PREENCHER / CONFIRMAR COM O RESTAURANTE:
+  - Nome legal (firma) e NIF da entidade que explora o restaurante: acrescentar na secção 1 (cartão "Responsável").
+  - Prazo de conservação dos dados de estatística configurado no Google Analytics (secção 3.3).
+  - Se o GA4 continuar desativado (GA_ID por preencher em js/head.js), a secção 3.3 descreve o que acontece quando for ativado.
+-->
+<main id="conteudo" class="wrap">
+
+<!-- ===================== PORTUGUÊS ===================== -->
+<div class="pt">
+  <p class="eyebrow">RGPD</p>
+  <h1>Política de privacidade</h1>
+  <p class="upd">Última atualização: 23 de novembro de 2026</p>
+  <p class="intro">Esta política explica que dados pessoais o Alecrim &amp; Brasa trata quando visita este site, nos envia uma mensagem ou faz uma reserva, para que servem, durante quanto tempo os guardamos e como pode exercer os seus direitos, nos termos do Regulamento Geral sobre a Proteção de Dados (RGPD, Regulamento (UE) 2016/679) e da Lei n.º 58/2019.</p>
+
+  <nav class="toc" aria-label="Índice">
+    <h2>Índice</h2>
+    <ol>
+      <li><a href="#pt-responsavel">Quem é o responsável</a></li>
+      <li><a href="#pt-resumo">Resumo</a></li>
+      <li><a href="#pt-dados">Que dados tratamos e para quê</a></li>
+      <li><a href="#pt-cookies">Cookies e armazenamento no navegador</a></li>
+      <li><a href="#pt-terceiros">Com quem partilhamos os dados</a></li>
+      <li><a href="#pt-transferencias">Transferências para fora da UE</a></li>
+      <li><a href="#pt-direitos">Os seus direitos</a></li>
+      <li><a href="#pt-reclamacao">Reclamação à CNPD</a></li>
+      <li><a href="#pt-alteracoes">Alterações a esta política</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <section id="pt-responsavel">
+      <h2>1. Quem é o responsável</h2>
+      <p>O responsável pelo tratamento dos seus dados é o restaurante <b>Alecrim &amp; Brasa</b>.</p>
+      <div class="card">
+        <dl>
+          <dt>Morada</dt><dd>Rua das Brasas 12, 1100-000 Lisboa, Portugal</dd>
+          <dt>Telefone</dt><dd><a href="tel:+351210000000">+351 210 000 000</a></dd>
+          <dt>Email</dt><dd><a href="mailto:geral@alecrimebrasa.pt">geral@alecrimebrasa.pt</a></dd>
+        </dl>
+      </div>
+      <p>Para qualquer questão sobre os seus dados, contacte-nos por um destes meios. Não temos encarregado da proteção de dados (DPO), por não ser obrigatório para a nossa atividade.</p>
+    </section>
+
+    <section id="pt-resumo">
+      <h2>2. Resumo</h2>
+      <ul>
+        <li>Não vendemos nem cedemos os seus dados para publicidade.</li>
+        <li>O site não tem contas de cliente nem pagamentos online.</li>
+        <li>Só recolhemos os dados que nos envia: pelo formulário de contacto, pelo WhatsApp ou por telefone.</li>
+        <li>Os cookies de estatística (Google Analytics) só são usados se os aceitar.</li>
+        <li>O mapa da Google só é carregado se carregar em «Mostrar mapa».</li>
+        <li>As fontes do site estão alojadas no próprio site, sem pedidos à Google.</li>
+      </ul>
+    </section>
+
+    <section id="pt-dados">
+      <h2>3. Que dados tratamos e para quê</h2>
+
+      <h3>3.1 Formulário de contacto («Fale connosco»)</h3>
+      <ul>
+        <li><b>Dados:</b> nome, email, assunto (opcional), a sua mensagem, a língua do site e a data e hora em que deu o consentimento.</li>
+        <li><b>Finalidade:</b> responder ao seu comentário, pedido de informação ou pedido para eventos e grupos.</li>
+        <li><b>Base legal:</b> o seu consentimento (artigo 6.º, n.º 1, alínea a) do RGPD), dado ao assinalar a caixa antes de enviar. Pode retirá-lo a qualquer momento, sem afetar o que foi feito antes.</li>
+        <li><b>Como é enviado:</b> neste site o formulário funciona em modo de demonstração: a mensagem não é enviada nem guardada, e nenhum dado sai do seu navegador.</li>
+        <li><b>Conservação:</b> o tempo necessário para responder e dar seguimento ao seu pedido e, no máximo, 12 meses após a última troca de mensagens. Depois disso, o email é apagado.</li>
+      </ul>
+
+      <h3>3.2 Reservas e contactos por WhatsApp ou telefone</h3>
+      <ul>
+        <li>A janela «Reservar mesa» do site não envia nada para nós: apenas prepara uma mensagem (nome, telefone, número de pessoas, data e hora) que é aberta no <b>WhatsApp</b>, onde a envia, se quiser.</li>
+        <li><b>Finalidade:</b> gerir e confirmar a sua reserva ou responder ao seu contacto.</li>
+        <li><b>Base legal:</b> diligências a seu pedido antes da prestação do serviço (artigo 6.º, n.º 1, alínea b) do RGPD).</li>
+        <li><b>Conservação:</b> o tempo necessário para gerir a reserva ou o pedido.</li>
+        <li>O WhatsApp é um serviço da Meta (WhatsApp Ireland Limited). As mensagens trocadas nesse serviço são também tratadas pela Meta de acordo com a <a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener">política de privacidade do WhatsApp</a>.</li>
+      </ul>
+
+      <h3>3.3 Estatísticas de visitas (Google Analytics)</h3>
+      <ul>
+        <li>Para saber quantas pessoas visitam o site e de onde vêm, podemos usar o <b>Google Analytics 4</b>, da Google Ireland Limited.</li>
+        <li><b>Só com o seu consentimento</b> (artigo 6.º, n.º 1, alínea a) do RGPD): enquanto não carregar em «Aceitar» no aviso de cookies, o site não carrega o Google Analytics e não faz qualquer pedido à Google.</li>
+        <li><b>Dados:</b> páginas vistas, cliques em botões do site (por exemplo «Reservar», «Como chegar» ou o WhatsApp, sem o conteúdo das mensagens), tipo de dispositivo e navegador, língua e localização aproximada. O Google Analytics 4 não guarda o endereço IP completo. Os sinais de publicidade estão desligados.</li>
+        <li><b>Conservação:</b> no máximo 14 meses na conta do Google Analytics.</li>
+        <li>Pode mudar de ideias a qualquer momento em «Preferências de cookies», no rodapé do site. Se recusar depois de ter aceitado, os cookies do Google Analytics são apagados.</li>
+      </ul>
+
+      <h3>3.4 Mapa (Google Maps)</h3>
+      <p>O mapa na secção de localização só é carregado se carregar em «Mostrar mapa». A partir daí, a Google recebe o seu endereço IP e pode usar cookies, de acordo com a <a href="https://policies.google.com/privacy?hl=pt-PT" target="_blank" rel="noopener">política de privacidade da Google</a>. Os botões «Como chegar» e «Ver todas as avaliações no Google» abrem o Google Maps num novo separador.</p>
+
+      <h3>3.5 Alojamento do site</h3>
+      <p>O site está alojado na <b>Vercel</b>. Como em qualquer site, o servidor regista dados técnicos de cada visita (endereço IP, data e hora, página pedida e navegador) para entregar as páginas e proteger o site contra abusos. A base legal é o nosso interesse legítimo em manter o site seguro e a funcionar (artigo 6.º, n.º 1, alínea f) do RGPD). Estes registos são guardados por pouco tempo pela Vercel.</p>
+
+      <h3>3.6 Redes sociais</h3>
+      <p>Os ícones do Instagram e do Facebook são simples ligações: nada é carregado dessas redes enquanto não carregar nelas. Ao visitar as nossas páginas nessas redes, aplica-se a política de privacidade da Meta.</p>
+    </section>
+
+    <section id="pt-cookies">
+      <h2>4. Cookies e armazenamento no navegador</h2>
+      <table class="tbl">
+        <thead><tr><th>Nome</th><th>Para quê</th><th>Duração</th></tr></thead>
+        <tbody>
+          <tr><td><code>ds-lang</code></td><td>Lembrar a língua escolhida (PT ou EN). Fica só no seu navegador (localStorage) e não é enviado a ninguém.</td><td>Até o apagar</td></tr>
+          <tr><td><code>ds-consent</code></td><td>Lembrar se aceitou ou recusou os cookies de estatística. Fica só no seu navegador.</td><td>Até o apagar</td></tr>
+          <tr><td><code>_ga</code>, <code>_ga_*</code></td><td>Cookies do Google Analytics, para distinguir visitantes e sessões. <b>Só se aceitar.</b></td><td>Até 2 anos</td></tr>
+        </tbody>
+      </table>
+      <p>Pode também apagar os cookies e os dados do site nas definições do seu navegador.</p>
+    </section>
+
+    <section id="pt-terceiros">
+      <h2>5. Com quem partilhamos os dados</h2>
+      <p>Não vendemos os seus dados. Só os partilhamos com os prestadores de serviços necessários para o site e os contactos funcionarem, que os tratam por nossa conta:</p>
+      <ul>
+        <li><b>Google</b>: Google Analytics, se aceitar; Google Maps, se o abrir;</li>
+        <li><b>Vercel</b>: alojamento do site;</li>
+        <li><b>Meta / WhatsApp</b>: se nos contactar pelo WhatsApp.</li>
+      </ul>
+      <p>Podemos ainda ter de comunicar dados às autoridades, quando a lei o exija.</p>
+    </section>
+
+    <section id="pt-transferencias">
+      <h2>6. Transferências para fora da UE</h2>
+      <p>Alguns destes prestadores (Google, Vercel e Meta) podem tratar dados fora do Espaço Económico Europeu, nomeadamente nos Estados Unidos. Quando isso acontece, a transferência é feita com as garantias previstas no RGPD, como a decisão de adequação da Comissão Europeia para o EU-U.S. Data Privacy Framework (para as empresas certificadas) ou as cláusulas contratuais-tipo aprovadas pela Comissão.</p>
+    </section>
+
+    <section id="pt-direitos">
+      <h2>7. Os seus direitos</h2>
+      <p>Em qualquer momento, pode pedir-nos:</p>
+      <ul>
+        <li><b>acesso</b> aos dados que temos sobre si;</li>
+        <li><b>retificação</b> de dados errados ou incompletos;</li>
+        <li><b>apagamento</b> dos seus dados;</li>
+        <li><b>limitação</b> do tratamento;</li>
+        <li><b>oposição</b> ao tratamento baseado no nosso interesse legítimo;</li>
+        <li><b>portabilidade</b> dos dados que nos forneceu;</li>
+        <li><b>retirada do consentimento</b>, sem afetar o que foi feito antes.</li>
+      </ul>
+      <p>Para exercer estes direitos, escreva para <a href="mailto:geral@alecrimebrasa.pt">geral@alecrimebrasa.pt</a>, ligue para o <a href="tel:+351210000000">+351 210 000 000</a> ou fale connosco no restaurante. Respondemos no prazo de um mês. Podemos pedir-lhe que confirme a sua identidade. O exercício destes direitos é gratuito.</p>
+      <p>Não tomamos decisões automatizadas nem fazemos perfis com os seus dados.</p>
+    </section>
+
+    <section id="pt-reclamacao">
+      <h2>8. Reclamação à CNPD</h2>
+      <p>Se considerar que os seus dados não estão a ser bem tratados, tem o direito de apresentar reclamação à autoridade de controlo em Portugal, a <b>Comissão Nacional de Proteção de Dados (CNPD)</b>: <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a>. Agradecemos que fale primeiro connosco, para tentarmos resolver a questão.</p>
+    </section>
+
+    <section id="pt-alteracoes">
+      <h2>9. Alterações a esta política</h2>
+      <p>Podemos atualizar esta política se o site ou a lei mudarem. A data da última atualização está sempre no topo desta página.</p>
+    </section>
+  </article>
+</div>
+
+<!-- ===================== ENGLISH ===================== -->
+<div class="en" lang="en">
+  <p class="eyebrow">GDPR</p>
+  <h1>Privacy policy</h1>
+  <p class="upd">Last updated: 23 November 2026</p>
+  <p class="intro">This policy explains which personal data Alecrim &amp; Brasa processes when you visit this website, send us a message or book a table, what it is used for, how long we keep it and how you can exercise your rights under the General Data Protection Regulation (GDPR, Regulation (EU) 2016/679) and Portuguese Law no. 58/2019. The Portuguese version prevails in case of doubt.</p>
+
+  <nav class="toc" aria-label="Contents">
+    <h2>Contents</h2>
+    <ol>
+      <li><a href="#en-controller">Who is responsible</a></li>
+      <li><a href="#en-summary">Summary</a></li>
+      <li><a href="#en-data">What data we process and why</a></li>
+      <li><a href="#en-cookies">Cookies and browser storage</a></li>
+      <li><a href="#en-recipients">Who we share data with</a></li>
+      <li><a href="#en-transfers">Transfers outside the EU</a></li>
+      <li><a href="#en-rights">Your rights</a></li>
+      <li><a href="#en-complaint">Complaints to the CNPD</a></li>
+      <li><a href="#en-changes">Changes to this policy</a></li>
+    </ol>
+  </nav>
+
+  <article>
+    <section id="en-controller">
+      <h2>1. Who is responsible</h2>
+      <p>The data controller is the restaurant <b>Alecrim &amp; Brasa</b>.</p>
+      <div class="card">
+        <dl>
+          <dt>Address</dt><dd>Rua das Brasas 12, 1100-000 Lisboa, Portugal</dd>
+          <dt>Phone</dt><dd><a href="tel:+351210000000">+351 210 000 000</a></dd>
+          <dt>Email</dt><dd><a href="mailto:geral@alecrimebrasa.pt">geral@alecrimebrasa.pt</a></dd>
+        </dl>
+      </div>
+      <p>For any question about your data, please contact us using any of these. We have not appointed a data protection officer (DPO), as it is not required for our activity.</p>
+    </section>
+
+    <section id="en-summary">
+      <h2>2. Summary</h2>
+      <ul>
+        <li>We do not sell your data or share it for advertising.</li>
+        <li>The website has no customer accounts and no online payments.</li>
+        <li>We only collect the data you send us: through the contact form, WhatsApp or by phone.</li>
+        <li>Analytics cookies (Google Analytics) are only used if you accept them.</li>
+        <li>The Google map is only loaded if you click “Show map”.</li>
+        <li>The website fonts are hosted on the website itself, with no requests to Google.</li>
+      </ul>
+    </section>
+
+    <section id="en-data">
+      <h2>3. What data we process and why</h2>
+
+      <h3>3.1 Contact form (“Get in touch”)</h3>
+      <ul>
+        <li><b>Data:</b> name, email, subject (optional), your message, the website language and the date and time you gave consent.</li>
+        <li><b>Purpose:</b> to reply to your comment, information request or request for events and groups.</li>
+        <li><b>Legal basis:</b> your consent (Article 6(1)(a) GDPR), given by ticking the box before sending. You can withdraw it at any time, without affecting what was done before.</li>
+        <li><b>How it is sent:</b> on this website the form runs in demo mode: the message is neither sent nor stored, and no data leaves your browser.</li>
+        <li><b>Retention:</b> as long as needed to reply and follow up on your request and, at most, 12 months after the last exchange. After that, the email is deleted.</li>
+      </ul>
+
+      <h3>3.2 Bookings and contacts by WhatsApp or phone</h3>
+      <ul>
+        <li>The website’s “Book a table” window does not send anything to us: it only prepares a message (name, phone, number of guests, date and time) that opens in <b>WhatsApp</b>, where you send it if you wish.</li>
+        <li><b>Purpose:</b> to manage and confirm your booking or reply to your contact.</li>
+        <li><b>Legal basis:</b> steps taken at your request before providing the service (Article 6(1)(b) GDPR).</li>
+        <li><b>Retention:</b> as long as needed to manage the booking or request.</li>
+        <li>WhatsApp is a Meta service (WhatsApp Ireland Limited). Messages exchanged there are also processed by Meta under the <a href="https://www.whatsapp.com/legal/privacy-policy-eea" target="_blank" rel="noopener">WhatsApp privacy policy</a>.</li>
+      </ul>
+
+      <h3>3.3 Visitor statistics (Google Analytics)</h3>
+      <ul>
+        <li>To know how many people visit the website and where they come from, we may use <b>Google Analytics 4</b>, by Google Ireland Limited.</li>
+        <li><b>Only with your consent</b> (Article 6(1)(a) GDPR): until you click “Accept” in the cookie notice, the website does not load Google Analytics and makes no request to Google.</li>
+        <li><b>Data:</b> pages viewed, clicks on website buttons (for example “Book”, “Get directions” or WhatsApp, never the content of messages), device and browser type, language and approximate location. Google Analytics 4 does not store full IP addresses. Advertising signals are turned off.</li>
+        <li><b>Retention:</b> at most 14 months in the Google Analytics account.</li>
+        <li>You can change your mind at any time under “Cookie preferences” in the website footer. If you decline after accepting, the Google Analytics cookies are deleted.</li>
+      </ul>
+
+      <h3>3.4 Map (Google Maps)</h3>
+      <p>The map in the location section is only loaded if you click “Show map”. From then on, Google receives your IP address and may set cookies, under the <a href="https://policies.google.com/privacy?hl=en-GB" target="_blank" rel="noopener">Google privacy policy</a>. The “Get directions” and Google reviews buttons open Google Maps in a new tab.</p>
+
+      <h3>3.5 Website hosting</h3>
+      <p>The website is hosted by <b>Vercel</b>. As with any website, the server logs technical data for each visit (IP address, date and time, page requested and browser) to deliver the pages and protect the website against abuse. The legal basis is our legitimate interest in keeping the website secure and working (Article 6(1)(f) GDPR). Vercel keeps these logs for a short period.</p>
+
+      <h3>3.6 Social networks</h3>
+      <p>The Instagram and Facebook icons are plain links: nothing is loaded from those networks unless you click them. When you visit our pages there, Meta’s privacy policy applies.</p>
+    </section>
+
+    <section id="en-cookies">
+      <h2>4. Cookies and browser storage</h2>
+      <table class="tbl">
+        <thead><tr><th>Name</th><th>Purpose</th><th>Duration</th></tr></thead>
+        <tbody>
+          <tr><td><code>ds-lang</code></td><td>Remembers your language (PT or EN). It stays in your browser only (localStorage) and is never sent to anyone.</td><td>Until you delete it</td></tr>
+          <tr><td><code>ds-consent</code></td><td>Remembers whether you accepted or declined analytics cookies. It stays in your browser only.</td><td>Until you delete it</td></tr>
+          <tr><td><code>_ga</code>, <code>_ga_*</code></td><td>Google Analytics cookies, to tell visitors and sessions apart. <b>Only if you accept.</b></td><td>Up to 2 years</td></tr>
+        </tbody>
+      </table>
+      <p>You can also delete cookies and website data in your browser settings.</p>
+    </section>
+
+    <section id="en-recipients">
+      <h2>5. Who we share data with</h2>
+      <p>We do not sell your data. We only share it with the service providers needed for the website and contacts to work, who process it on our behalf:</p>
+      <ul>
+        <li><b>Google</b>: Google Analytics, if you accept; Google Maps, if you open it;</li>
+        <li><b>Vercel</b>: website hosting;</li>
+        <li><b>Meta / WhatsApp</b>: if you contact us on WhatsApp.</li>
+      </ul>
+      <p>We may also have to disclose data to the authorities where required by law.</p>
+    </section>
+
+    <section id="en-transfers">
+      <h2>6. Transfers outside the EU</h2>
+      <p>Some of these providers (Google, Vercel and Meta) may process data outside the European Economic Area, namely in the United States. When this happens, the transfer relies on the safeguards provided for in the GDPR, such as the European Commission’s adequacy decision for the EU-U.S. Data Privacy Framework (for certified companies) or the standard contractual clauses approved by the Commission.</p>
+    </section>
+
+    <section id="en-rights">
+      <h2>7. Your rights</h2>
+      <p>At any time, you can ask us for:</p>
+      <ul>
+        <li><b>access</b> to the data we hold about you;</li>
+        <li><b>rectification</b> of inaccurate or incomplete data;</li>
+        <li><b>erasure</b> of your data;</li>
+        <li><b>restriction</b> of processing;</li>
+        <li><b>objection</b> to processing based on our legitimate interest;</li>
+        <li><b>portability</b> of the data you gave us;</li>
+        <li><b>withdrawal of consent</b>, without affecting what was done before.</li>
+      </ul>
+      <p>To exercise these rights, write to <a href="mailto:geral@alecrimebrasa.pt">geral@alecrimebrasa.pt</a>, call <a href="tel:+351210000000">+351 210 000 000</a> or talk to us at the restaurant. We reply within one month. We may ask you to confirm your identity. Exercising these rights is free of charge.</p>
+      <p>We do not make automated decisions or build profiles with your data.</p>
+    </section>
+
+    <section id="en-complaint">
+      <h2>8. Complaints to the CNPD</h2>
+      <p>If you believe your data is not being handled properly, you have the right to lodge a complaint with the Portuguese supervisory authority, the <b>Comissão Nacional de Proteção de Dados (CNPD)</b>: <a href="https://www.cnpd.pt" target="_blank" rel="noopener">www.cnpd.pt</a>. We would appreciate it if you talked to us first, so we can try to solve the issue.</p>
+    </section>
+
+    <section id="en-changes">
+      <h2>9. Changes to this policy</h2>
+      <p>We may update this policy if the website or the law changes. The date of the last update is always shown at the top of this page.</p>
+    </section>
+  </article>
+</div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p>© 2026 Alecrim &amp; Brasa · Lisboa<span class="sep"></span><a href="./"><span class="pt">Voltar ao início</span><span class="en" lang="en">Back to home</span></a><button type="button" class="linkbtn js-consent-prefs" hidden><span class="pt">Preferências de cookies</span><span class="en" lang="en">Cookie preferences</span></button></p>
+  </div>
+</footer>
+
+<!-- Banner de cookies: o mesmo da página principal (gerido pelo js/head.js) -->
+<div class="consent" role="region" aria-label="Cookies" hidden>
+  <p><span class="pt"><b>Cookies de estatística.</b> Usamos o Google Analytics para saber quantas pessoas visitam a página e de onde vêm. Só guardamos cookies se aceitar. <a href="#pt-cookies">Saber mais</a></span><span class="en" lang="en"><b>Analytics cookies.</b> We use Google Analytics to see how many people visit this page and where they come from. We only set cookies if you accept. <a href="#en-cookies">Learn more</a></span></p>
+  <div class="consent-a">
+    <button type="button" class="btn btn-line js-consent-no"><span class="pt">Recusar</span><span class="en" lang="en">Decline</span></button>
+    <button type="button" class="btn btn-gold js-consent-yes"><span class="pt">Aceitar</span><span class="en" lang="en">Accept</span></button>
+  </div>
+</div>
+
+<script src="js/lang.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+Checklist final
+
+Fase 1 — Revisão e qualidade
+Obrigatória
+
+Garantir que tudo funciona corretamente antes da publicação.
+- [ ] Rever todos os textos, preços e informações do restaurante.
+- [ ] Confirmar logótipo, cores e identidade visual.
+- [ ] Testar todas as imagens do cardápio.
+- [ ] Verificar botões, links e chamadas para ação.
+- [ ] Testar formulários e contactos.
+- [ ] Corrigir erros visuais e de navegação.
+
+Fase 2 — Responsividade
+- [ ] Testar em desktop.
+- [ ] Testar em tablet.
+- [ ] Testar em diferentes telemóveis.
+- [ ] Verificar menus, imagens e tipografia.
+- [ ] Confirmar que não existe scroll horizontal indesejado.
+
+Fase 3 — Performance e segurança
+- [ ] Comprimir imagens (WebP ou AVIF).
+- [ ] Implementar lazy loading nas imagens.
+- [ ] Verificar velocidade com Google PageSpeed Insights.
+- [ ] Configurar HTTPS.
+- [ ] Proteger formulários e validar dados.
+- [ ] Verificar dependências e vulnerabilidades.
+- [ ] Configurar cabeçalhos de segurança.
+
+Fase 4 — SEO e presença online
+- [ ] Configurar título e meta description.
+- [ ] Adicionar favicon.
+- [ ] Configurar Open Graph para partilhas nas redes sociais.
+- [ ] Criar sitemap.xml.
+- [ ] Configurar robots.txt.
+- [ ] Adicionar dados estruturados Schema.org para restaurante.
+- [ ] Configurar Google Search Console.
+- [ ] Ligar o website ao Google Business Profile.

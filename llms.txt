@@ -1,0 +1,88 @@
+# Alecrim & Brasa
+
+> Restaurante português em Lisboa: bistro e café com cozinha portuguesa de autor, petiscos para partilhar, peixe, marisco e carne. 4,8 ★ em 320 avaliações.
+
+Portuguese restaurant in Lisbon, Portugal (bistro and café). The website is available in Portuguese and English.
+
+## Informação prática
+
+- Morada: Rua das Brasas 12, 1100-000 Lisboa, Portugal
+- Telefone e WhatsApp: +351 210 000 000
+- Reservas: pelo WhatsApp (https://wa.me/351210000000) ou por telefone
+- Email: geral@alecrimebrasa.pt
+- Nota: restaurante fictício; este é um site de demonstração (portefólio). Os contactos não são reais.
+- Horário: segunda-feira 19:30–22:30; terça a sábado 12:30–15:00 e 19:30–22:30; domingo fechado
+- Preço: €€. Preços em euros, IVA incluído.
+- Espaço acolhedor com esplanada
+- Mapa: https://www.google.com/maps/search/?api=1&query=Lisboa%2C%20Portugal
+
+## Menu
+
+### Petiscos
+
+- Vieiras mornas com gelado crave: 12,00 € — Warm scallops with crab claw ice cream
+- Choco e camarão fritos: 12,00 € — Fried cuttlefish and shrimp
+- Pica-pau de vitela ou atum: 11,00 € — Pica-pau with veal or tuna
+- Cogumelos salteados com camarão: 10,00 € — Sautéed mushrooms with prawns
+- Puntilhas com molho de pimentos piquillo: 10,00 € — Baby squid with spicy piquillo pepper sauce
+- Bacalhau ao alho-óleo: 9,00 € — Cod with garlic and olive oil
+- Tomatada à alentejana: 9,00 € — Alentejo tomato soup with eggs and bread
+- Bolinhas de alheira: 5,00 € — Alheira sausage balls
+- Pimentos recheados com sapateira: 3,00 € — Peppers stuffed with crab
+- Mini bitoque de vitela com batatas fritas: 8,00 € — Mini veal steak with crispy egg and chips
+- Mexilhões à portuguesa: 9,00 € — Portuguese-style mussels
+- Bombèta Alecrim & Brasa: 9,00 €
+- Camarão ao alho: 10,00 € — Prawns with garlic
+- Lascas do lombo de bacalhau com broa: 9,50 € — Cod loin flakes with cornbread
+- Queijo de cabra com doce de tomate ou abóbora: 8,00 € — Goat cheese with tomato or pumpkin jam
+- Huevos rotos con jamón: 8,00 € — Spanish-style broken eggs with ham
+- Ovos mexidos com farinheira e espargos: 8,00 € — Scrambled eggs with farinheira sausage and asparagus
+- Ovos mexidos com alheira e cogumelos: 7,00 € — Scrambled eggs with alheira sausage and mushrooms
+- Batatas fritas bravas: 8,00 € — Bravas fries
+- Ovos mexidos com batatas fritas: 6,00 € — Scrambled eggs with French fries
+
+### Entradas
+
+- Pão: 1,50 € — Bread
+- Manteiga Alecrim & Brasa: 1,00 € — Our house butter
+- Azeitonas (vegetariano): 1,50 € — Olives
+- Batatas fritas doces (vegetariano): 2,50 € — Sweet potato fries
+
+### Carne
+
+- Bife do lombo Alecrim & Brasa: 18,00 € — Loin steak with sauce and chips
+- Mijoté de pato com risoto de cogumelos: 16,00 € — Duck thigh with mushroom risotto
+- Bife da vazia Alecrim & Brasa: 14,00 € — Sirloin steak with sauce and chips
+- Bitoque Alecrim & Brasa: 12,00 € — Steak with our sauce, chips and fried egg
+
+### Peixe e marisco
+
+- Risoto com vieiras e camarão: 18,00 € — Risotto with scallops and prawns
+- Risoto negro com camarão: 16,00 € — Black risotto with prawns
+- Caril de camarão: 16,00 € — Shrimp curry
+- Lombo de atum braseado com legumes salteados: 18,00 € — Braised tuna loin with sautéed vegetables
+- Timbale de cavala com legumes, espinafres e broa de milho: 16,00 € — Mackerel timbale with vegetables, spinach and cornbread
+
+### Vegetariano
+
+- Risoto de cogumelos com espargos (vegetariano): 13,00 € — Mushroom and asparagus risotto
+- Ovos, espargos, cogumelos e caju (vegetariano): 13,00 € — Eggs, asparagus, mushrooms and cashew
+
+### Tábua e acompanhamentos
+
+- Tábua de queijos, enchidos e 2 pimentos com sapateira (2 pessoas): 17,00 € — Cheese and cured meats board with 2 crab-stuffed peppers (for 2)
+- Arroz basmati (vegetariano): 2,00 € — Basmati rice
+- Batatas fritas (vegetariano): 2,00 € — French fries
+- Legumes salteados (vegetariano): 4,00 € — Sautéed vegetables
+- Salada ibérica: 5,00 € — Iberian salad
+
+### Sobremesas
+
+- Bolo Alecrim & Brasa: 3,00 € — Alecrim & Brasa cake
+- Cheesecake de frutos vermelhos e bolacha de gengibre: 3,00 € — Red berry cheesecake with ginger biscuit
+- Mousse de chocolate com caviar de azeite e flor de sal: 5,00 € — Chocolate mousse with olive oil caviar and sea salt flakes
+- Delícia de chocolate em três texturas: 5,00 € — Chocolate delight in three textures
+
+## Página
+
+- [Página principal](/): menu completo com fotos, alergénios, avaliações, horário, mapa e reservas

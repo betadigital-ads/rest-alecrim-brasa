@@ -1,0 +1,6 @@
+# Perfis do Chrome criados pelos testes locais
+tools/qa/
+# Segredos e lixo de sistema
+.env*
+.DS_Store
+Thumbs.db

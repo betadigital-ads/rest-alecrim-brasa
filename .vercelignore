@@ -1,0 +1,12 @@
+# Allowlist: só se publica o que está listado abaixo (tudo o resto fica de fora,
+# incluindo docs/, tools/, handoff.md e qualquer ficheiro novo na raiz)
+/*
+!index.html
+!privacidade.html
+!robots.txt
+!sitemap.xml
+!llms.txt
+!vercel.json
+!img
+!fonts
+!js

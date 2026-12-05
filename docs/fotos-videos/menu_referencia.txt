@@ -1,0 +1,1 @@
+Menu de referência: ver os pratos, descrições e preços no index.html (secção Menu) e no llms.txt.

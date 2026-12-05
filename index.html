@@ -659,7 +659,16 @@ html:not([lang="en"]) .en, html[lang="en"] .pt { display: none !important; }
 .lang button[aria-pressed="true"] { background: var(--gold); color: var(--bg); }
 /* O recuo ótico para a esquerda só a partir do tablet: no telemóvel encostava o texto a 5px da margem */
 .hero-c { position: relative; left: 0; flex: 1; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 56px; padding-top: 24px; }
-.hero-logo { display: block; width: 236px; height: auto; filter: drop-shadow(0 2px 14px rgba(0, 0, 0, .55)); }
+/* Wordmark em texto: Cormorant para o nome, Manrope espaçado para o descritor */
+.wm { --wm: 2rem; margin: 0; display: inline-flex; flex-direction: column; align-items: flex-start; gap: calc(var(--wm) * .3); }
+.wm-n { display: block; font: 600 var(--wm)/.92 var(--serif); letter-spacing: -.01em; color: var(--ink); }
+.wm-amp { font-style: italic; font-weight: 500; color: var(--gold); padding-right: .04em; }
+.wm-s { display: flex; align-items: center; gap: .9em; align-self: stretch; font: 500 max(.6875rem, calc(var(--wm) * .2))/1 var(--sans); letter-spacing: .26em; color: rgba(245, 240, 230, .8); white-space: nowrap; }
+.wm-s::before, .wm-s::after { content: ""; flex: 1; min-width: 14px; height: 1px; background: rgba(201, 169, 110, .5); }
+.hero .wm { --wm: clamp(2.9rem, 13vw, 3.6rem); text-shadow: 0 2px 18px rgba(0, 0, 0, .55); }
+.about-mark .wm { --wm: 2.4rem; align-items: center; opacity: .92; }
+.about-mark .wm-n { text-align: center; }
+.foot .wm { margin-bottom: 20px; }
 .hero-tag { font-family: var(--serif); font-weight: 500; font-size: clamp(2.1rem, 9vw, 3.6rem); line-height: 1.08; max-width: 14ch; text-wrap: balance; text-shadow: 0 2px 24px rgba(0, 0, 0, .45); }
 .rating {
   display: inline-flex; align-self: flex-start; align-items: center; gap: 8px; margin-top: 20px; min-height: 44px;
@@ -776,7 +785,6 @@ html:not([lang="en"]) .en, html[lang="en"] .pt { display: none !important; }
   background: radial-gradient(80% 70% at 50% 40%, rgba(201, 169, 110, .12), transparent 70%), var(--surface);
   border: 1px solid var(--line);
 }
-.about-mark img { width: 62%; max-width: 300px; opacity: .9; }
 .about-mark figcaption { font: italic 500 clamp(1.25rem, 4.6vw, 1.5rem)/1.35 var(--serif); color: var(--ink); text-align: center; max-width: 26ch; text-wrap: balance; }
 .about .ph { border-radius: var(--r); display: flex; align-items: flex-end; padding: 16px; }
 
@@ -824,7 +832,6 @@ address { font-style: normal; }
 .foot { border-top: 1px solid var(--line); padding: 56px 0 40px; color: var(--ink-2); font-size: .9375rem; }
 .foot-g { display: grid; gap: 40px; }
 .foot h2 { font-size: 1.375rem; color: var(--ink); margin-bottom: 14px; }
-.foot-logo { display: block; width: 168px; height: auto; margin-bottom: 20px; }
 .foot a { color: var(--ink); text-underline-offset: 3px; text-decoration-color: rgba(201, 169, 110, .6); }
 .foot a:hover { color: var(--gold); }
 .foot li { min-height: 32px; display: flex; align-items: center; }
@@ -866,12 +873,11 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 
 /* Hero — abertura */
 .embers { position: absolute; inset: 0; z-index: -1; width: 100%; height: 100%; pointer-events: none; }
-.hero h1 { position: relative; align-self: flex-start; margin-bottom: clamp(24px, 3.2vw, 40px); overflow: hidden; }
-.hero h1::after {
-  content: ""; position: absolute; inset: 0; pointer-events: none;
-  background: linear-gradient(105deg, transparent 38%, rgba(255, 238, 200, .5) 50%, transparent 62%);
-  background-size: 300% 100%; background-position: 120% 0;
-  -webkit-mask: url(img/logo-texto.webp) center / contain no-repeat; mask: url(img/logo-texto.webp) center / contain no-repeat;
+.hero h1 { position: relative; align-self: flex-start; margin-bottom: clamp(24px, 3.2vw, 40px); }
+/* Reflexo de luz pelas próprias letras do nome (só com .motion) */
+.motion .hero .wm-n {
+  background: linear-gradient(105deg, var(--ink) 40%, #FFEEC8 50%, var(--ink) 60%) 120% 0 / 300% 100%;
+  -webkit-background-clip: text; background-clip: text; color: transparent;
 }
 
 @keyframes light { from { scale: 1.16; filter: brightness(.22) saturate(.5); } to { scale: 1.04; filter: none; } }
@@ -886,7 +892,7 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 .motion .hero-img { scale: 1.04; animation: light 3.2s var(--ease) both paused; }
 .motion .embers { animation: fadeIn 2.4s ease 1s both paused; }
 .motion .hero h1 { animation: logoIn 1.4s var(--ease) .3s both paused; }
-.motion .hero h1::after { animation: logoSheen 1.4s ease 1.6s both paused; }
+.motion .hero .wm-n { animation: logoSheen 1.4s ease 1.6s both paused; }
 .motion .hero-tag .w > span { animation: wordUp 1.1s var(--ease) calc(.85s + var(--i) * 60ms) both paused; }
 .motion .hero .status { animation: rise .9s var(--ease) 1.45s both paused; }
 .motion .hero .rating { animation: rise .9s var(--ease) 1.55s both paused; }
@@ -895,7 +901,7 @@ body { padding-bottom: calc(76px + env(safe-area-inset-bottom)); }
 .motion .hero-cta .btn + .btn { animation-delay: 1.92s; }
 .motion .hero .top { animation: fadeIn 1s ease 2.1s both paused; }
 .motion .bar { animation: barIn .8s var(--ease) 2.3s both paused; }
-.motion.go .hero-img, .motion.go .embers, .motion.go .hero h1, .motion.go .hero h1::after,
+.motion.go .hero-img, .motion.go .embers, .motion.go .hero h1, .motion.go .hero .wm-n,
 .motion.go .hero-tag .w > span, .motion.go .hero .status, .motion.go .hero .rating, .motion.go .hero-cta .btn,
 .motion.go .hero .top, .motion.go .bar { animation-play-state: running; }
 .rating { font-variant-numeric: tabular-nums; }
@@ -1066,7 +1072,7 @@ html.swap .pt, html.swap .en { animation: langIn .5s ease; }
   .sec { padding: 112px 0; }
   .foot-g { grid-template-columns: 1.1fr 1fr 1.6fr; }
   .hero-c { padding-bottom: 88px; }
-  .hero-logo { width: 300px; }
+  .hero .wm { --wm: 4.4rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1194,7 +1200,7 @@ html.consent-open .to-top { opacity: 0; pointer-events: none; }
     </div>
   </div>
   <div class="wrap hero-c">
-    <h1><img class="hero-logo" src="img/logo-texto.webp" srcset="img/logo-texto-480.webp 480w, img/logo-texto.webp 640w" sizes="236px" width="640" height="293" alt="Alecrim &amp; Brasa — Bistro e Café"></h1>
+    <h1 class="wm"><span class="wm-n">Alecrim<br><span class="wm-amp">&amp;</span> Brasa</span><span class="wm-s">Bistro e Café</span></h1>
     <p class="hero-tag"><span class="pt">A essência da cozinha portuguesa, servida com paixão.</span><span class="en" lang="en">The essence of Portuguese cooking, served with passion.</span></p>
     <a class="rating" href="#avaliacoes">
       <span class="pt"><b><span data-count="4.8" data-dec="1" data-loc="pt">4,8</span> ★</b> em <u><span data-count="320" data-loc="pt">320</span> avaliações</u></span><span class="en" lang="en"><b><span data-count="4.8" data-dec="1" data-loc="en">4.8</span> ★</b> from <u><span data-count="320" data-loc="en">320</span> reviews</u></span>
@@ -1749,7 +1755,7 @@ html.consent-open .to-top { opacity: 0; pointer-events: none; }
       </div>
       <!-- Quando houver foto do espaço: trocar este painel por <div class="ph"><img src="img/espaco.webp" …></div> (4:3, WebP, loading="lazy") -->
       <figure class="about-mark reveal">
-        <img src="img/logo-texto.webp" width="640" height="293" alt="" loading="lazy" decoding="async">
+        <p class="wm" aria-hidden="true"><span class="wm-n">Alecrim<br><span class="wm-amp">&amp;</span> Brasa</span><span class="wm-s">Bistro e Café</span></p>
         <figcaption><span class="pt">Um espaço acolhedor, com esplanada, para ficar à mesa sem pressa.</span><span class="en" lang="en">A welcoming room with a terrace, made for lingering at the table.</span></figcaption>
       </figure>
     </div>
@@ -1825,7 +1831,7 @@ html.consent-open .to-top { opacity: 0; pointer-events: none; }
   <div class="wrap">
     <div class="foot-g">
       <div>
-        <img class="foot-logo" src="img/logo-texto.webp" width="640" height="293" loading="lazy" decoding="async" alt="Alecrim &amp; Brasa">
+        <p class="wm"><span class="wm-n">Alecrim<br><span class="wm-amp">&amp;</span> Brasa</span><span class="wm-s">Bistro e Café</span></p>
         <address>Rua das Brasas 12<br>1100-000 Lisboa</address>
         <div class="lang" role="group" aria-label="Idioma / Language">
           <button type="button" data-lang="pt" aria-pressed="true" lang="pt">PT</button>

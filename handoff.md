@@ -102,7 +102,7 @@ Conceito: **"a brasa e o fio de ouro"**. Tudo em CSS/JS puro, sem bibliotecas, n
    - O QR code impresso a apontar para o domínio final.
 
 ## Correções (22/11/2026, tarde)
-- **Logótipo só com texto:** `img/logo-texto.webp` (640×293) e `img/logo-texto.png` (822×376), brancos com fundo transparente, extraídos do PNG do logótipo. Sem fundo preto, sem anel prateado e sem ornamentos. Usado no hero e no rodapé. O anel dourado animado foi retirado; o reflexo de luz passa agora só pelas letras (máscara CSS). O `logo.webp` circular continua no JSON-LD e o `logo-192.png` no favicon.
+- **Logótipo só com texto:** `img/logo-texto.webp` (640×293) e `img/logo-texto.png` (822×376), brancos com fundo transparente, extraídos do PNG do logótipo. Sem fundo preto, sem anel prateado e sem ornamentos. Já não são usados no HTML: o nome no hero, na secção Sobre, no rodapé e no topo da página de privacidade é agora texto (componente `.wm`), com "Alecrim & Brasa" em Cormorant Garamond 600, o "&" em itálico dourado e "Bistro e Café" em Manrope espaçado. O reflexo de luz passa pelas letras com `background-clip: text` (só com `.motion`). O `logo.webp` circular continua no JSON-LD e o `logo-192.png` no favicon.
 - **Transição hero → chips:** a foto dissolve-se no fundo (`.hero::after`, gradiente com um brilho quente ao centro). O fio de ouro com losango foi retirado a pedido.
 
 ## Revisão de design + dados de demonstração (22/11/2026, noite)
